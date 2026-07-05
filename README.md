@@ -1,6 +1,6 @@
 # Spotify Clone
 
-A responsive Spotify Web Player clone built using HTML and CSS.
+A responsive Spotify Web Player clone built using HTML and CSS..
 
 ## Features
 
