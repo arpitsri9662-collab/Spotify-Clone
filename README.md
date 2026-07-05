@@ -24,4 +24,4 @@ A responsive Spotify Web Player clone built using HTML and CSS..
 
 ## Live Demo
 
-https://yourusername.github.io/Spotify-Clone/
+https://arpitsri9662-collab.github.io/Spotify-Clone/
